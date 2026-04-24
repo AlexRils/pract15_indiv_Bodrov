@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v5.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v5.0": {
+      "bodrov_pract15_sad3/1.0.0": {
+        "runtime": {
+          "bodrov_pract15_sad3.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "bodrov_pract15_sad3/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
